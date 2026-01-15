@@ -1,0 +1,85 @@
+* {
+    font-family: sans-serif;
+}
+body {
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: auto auto;
+}
+.box {
+    width: 70px;
+    height: 70px;
+    border-radius: 4px;
+    text-align: center;
+    cursor: pointer;
+}
+.box:hover {
+    scale: 1.1;
+    transform: translateY(-3px);
+    box-shadow: 0px 0px 10px rgb(89, 4, 4);
+}
+.formula {
+    font-weight: 600;
+    font-size: 30px;
+    display: block;
+}
+.name {
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+.atomicNo {
+    font-size: 11px;
+    margin-right: 50px;
+    font-weight: 600;
+}
+.blue {
+    background-image: linear-gradient(rgb(50, 50, 47), #5169c0);
+    color: white;
+}
+.icyCyan {
+    background-image: linear-gradient(rgb(139, 77, 162), #b0d3e4);
+    color: white;
+}
+.red {
+    background-image: linear-gradient(rgb(39, 58, 98), #94cae5);
+    color: white;
+}
+.purple {
+    background-image: linear-gradient(rgb(52, 59, 145), #b0d3e4);
+    color: white;
+}
+.green {
+    background-image: linear-gradient(rgb(29, 68, 49), #5a92ae);
+    color: white;
+}
+.yellow {
+    background-image: linear-gradient(rgb(84, 21, 31), #5bb6e3);
+    color: white;
+}
+.pink {
+    background-image: linear-gradient(rgb(80, 18, 151), #b0d3e4);
+    color: white;
+}
+.gray {
+    background-image: linear-gradient(rgb(21, 37, 127), #b0d3e4);
+    color: white;
+}
+.icyBlue {
+    background-image: linear-gradient(rgb(100, 38, 91), #020202);
+    color: white;
+}
+.orange {
+    background-image: linear-gradient(rgb(94, 94, 71), #0c3e57);
+    color: white;
+}
+.table1 {
+    margin-top: 30px;
+} 
+.table2 { margin-top: 50px; 
+          margin-left: 140px;
+    }
+
+
